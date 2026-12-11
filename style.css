@@ -1,0 +1,273 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #f8fafc;
+  min-height: 100vh;
+  padding: 18px;
+  transition: background 0.4s ease;
+}
+
+body.tema-galaxy {
+  background: radial-gradient(circle at top, #2e1a47, #1c1638 55%, #0f0c24 100%);
+}
+
+body.tema-ocean {
+  background: radial-gradient(circle at top, #006064, #00363a 55%, #001f24 100%);
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  font-size: 26px;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-top: 4px;
+}
+
+.tab-nav,
+.sub-nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.tab-btn,
+.sub-btn {
+  flex: 1;
+  min-width: 90px;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-btn.aktif,
+.sub-btn.aktif {
+  background: #38bdf8;
+  color: #0f172a;
+  border-color: #38bdf8;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 14px;
+  backdrop-filter: blur(8px);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.timer-display {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  margin: 12px 0;
+  color: #7dd3fc;
+}
+
+.btn-row,
+.input-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #0284c7;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+textarea,
+input[type="text"],
+.select-box {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(15, 23, 42, 0.65);
+  color: #f8fafc;
+  font-family: inherit;
+}
+
+.input-row input[type="text"] {
+  flex: 1;
+}
+
+.info-text {
+  font-size: 13px;
+  color: #80cbc4;
+  margin-top: 8px;
+}
+
+.pemisah-nota {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin: 14px 0;
+}
+
+.kepala-buku-nota {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.senarai-nota {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nota-item {
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.nota-item-atas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.tag-subjek {
+  background: rgba(56, 189, 248, 0.25);
+  color: #bae6fd;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.nota-masa {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.nota-tajuk {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+
+.nota-isi {
+  font-size: 13px;
+  line-height: 1.45;
+  white-space: pre-line;
+  color: #e2e8f0;
+}
+
+.chat-box {
+  max-height: 260px;
+  overflow-y: auto;
+  background: rgba(15, 23, 42, 0.45);
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.chat-item {
+  padding: 9px 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-bottom: 8px;
+  max-width: 86%;
+}
+
+.chat-item.chat-saya {
+  margin-left: auto;
+  background: rgba(56, 189, 248, 0.25);
+  border: 1px solid rgba(125, 211, 252, 0.4);
+}
+
+.chat-meta {
+  font-size: 11px;
+  color: #cbd5e1;
+  margin-bottom: 3px;
+}
+
+.chat-teks {
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.kuiz-box {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.pilihan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pilihan-btn {
+  text-align: left;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.canvas-bola {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  background: #1b5e20;
+}
+
+.qna-item {
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.45);
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.jawapan-item {
+  margin-top: 4px;
+  padding-left: 10px;
+  color: #bae6fd;
+  font-size: 13px;
+}
